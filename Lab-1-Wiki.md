@@ -1,6 +1,6 @@
 Professor: Yug Yung Lee
 
-                                                  **Team 11**
+                                                  Team 11
 ***
 
 **Team Member 1:**
