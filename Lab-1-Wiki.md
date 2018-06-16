@@ -113,6 +113,15 @@ Using Intersection and XOR operators we will be fetching the common and not comm
 
 **Task 5 : Management System**
 
+> Code Snippets
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/MSCode1.PNG)
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/MsCode2.PNG)
+
+
+> Output:
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/MsOutput.PNG)
 
 
 **Task 6 : Get most frequent item in Vector List**
