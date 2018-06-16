@@ -67,3 +67,64 @@ All the Explanation is given as comments in the code.
 > Input and Output
 
 ![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/SentenceOutput.PNG)
+
+
+**Task 3 : Find Triplets that gives Sum as 0**
+
+> Code Snippet
+
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/TripletsCode.PNG)
+
+
+We will be have 3 different 'for' loops, which will be iterating and tries to add different combination of Triplets.
+In the code, say n=7
+Now --> 1st loop will be iterated from 0 to 4 index of the array and 2nd loop will start from index 1 and 3rd loop will start from index 2 and so and all the combinations of triplets will be covered in this case.
+
+
+> Output (Triplets Exist)
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/TripletsSuccessfulOutput.PNG)
+
+
+> Output (No Triplets Exist)
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/TripletNotExist.PNG)
+
+
+
+**Task 4 : Common and Not Common Students from 2 different classes.**
+
+
+> Code Snippet:
+
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/StudentsCode.PNG)
+
+
+We will be asking for Input students list for different courses i.e. Web and Python.
+Using Intersection and XOR operators we will be fetching the common and not common students list as shown in Output below.
+
+> Output
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/StudentsInuptOutput.PNG)
+
+
+
+**Task 5 : Management System**
+
+
+
+**Task 6 : Get most frequent item in Vector List**
+
+
+> Code Snippet
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/NumpyMostCommonCode.PNG)
+
+
+Explanation of the code is given as comments in the code.
+
+> Output
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/NumpyOutput.PNG)
