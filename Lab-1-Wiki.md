@@ -51,3 +51,19 @@ We are using 're' import (Regular Expressions) to complete this Task.
 > Case 6 : All Validations Correct
 
 ![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/PasswordCorrect.PNG)
+
+
+**Task 2: Sentence Middle, Highest, Reverse Order**
+
+
+> Code Snippet
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/SentenceCode1.PNG)
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/SentenceCode2.PNG)
+
+
+All the Explanation is given as comments in the code.
+
+> Input and Output
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab1/Documentation/SentenceOutput.PNG)
