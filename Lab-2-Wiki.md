@@ -208,3 +208,25 @@ BiGrams:
 **Task 4: K Nearest Neighbour**
 ***
 
+For this Task, we tried to calculate the accuracy score with the Change in 'K' (nearest_neighbours)
+
+For this, we imported all the Required Imports and Fitted data and created train_test_split data based on which we
+calculated the Accuracy Scores by change in 'K'
+
+
+**Code Snippet:**
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab2/Documentation/KNNCodeSnippet.PNG)
+
+
+**Output:**
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab2/Documentation/KNNOutput.PNG)
+
+
+**Analysis:**
+
+As the 'K' (nearest_neighbours) increases the model will fit better which leads to Low Variance.
+But if K is low, say 1 then the model will be overfit which leads to High Variance.
+
+K-Value will have impact on the test data, that is why there will be variations in the accuracy.
