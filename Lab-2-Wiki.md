@@ -97,3 +97,114 @@ When Applied on both the Models for Digits dataset, LR has more accuracy compare
 **TASK2 : Support Vector Machine Classification**
 ***
 
+For this Task, We have chosen IRIS dataset:
+
+**Code Snippet:**
+
+`clf = SVC(kernel='linear', C=1.0, gamma=0.1).fit(X_train, Y_train)`
+`clf.fit(X_test, Y_test)`
+`y_pred = clf.predict(X_test)`
+`print("Linear Kernel Accuracy :", metrics.accuracy_score(Y_test, y_pred))`
+
+`# Increasing Random State increases accuracy`
+
+`"""`
+`RBF Kernel`
+`"""`
+`clf1 = SVC(kernel='rbf', C=1.0, gamma=0.2).fit(X_train, Y_train)`
+`clf1.fit(X_test, Y_test)`
+`y_pred = clf1.predict(X_test)`
+`print("RBF kernel Accuracy : ",metrics.accuracy_score(Y_test, y_pred))`
+
+`# Plotting`
+`plot.scatter(X[:, 0], X[:, 1], c=Y)`
+`plot.show()`
+
+
+**Output Plot for the Data and Target:**
+
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab2/Documentation/SVMFig.png)
+
+
+We used Linear vs RBF kernel for checking which have more accuracy and what parameters are affecting the accuracy.
+The Output Accuracies are like below:
+
+
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab2/Documentation/SvmOutputAccuracy.PNG)
+
+
+**Which is Better ?**
+***
+
+Based on the Result, Linear Kernel have more accuracy compared to RBF kernel for the Iris Dataset.
+But the accuracy depends on different parameters like random_state, gamma parameter etc..
+
+If there is change in random_state or gamma parameters, we can achieve more accuracy.
+& In some cases we have more accuracy for RBF kernel than Linear one for the same Iris dataset.
+
+So, Linear Kernel Works when features are comparatively more and RBF works better when features are comparatively smaller.
+
+
+
+**TASK2 : Summarize Text File**
+***
+
+For this, we calculated Lemmatization, Bigrams (Top5, Frequency), Sentence reading from text file etc..
+
+**Text File we read:**
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab2/Documentation/inputTextFile.PNG)
+
+
+**Code Snippet:**
+
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab2/Documentation/TextFileCodeSnippet.PNG)
+
+
+Lemmatization:
+
+`# Word Tokenization - To get each Word from the Text`
+`tokens = word_tokenize(fileData)`
+
+`# Applying Lemmatization on the Words`
+`lemmatizer = WordNetLemmatizer()`
+`lemmatizerOutput = []`
+`print("Lemmatized Output : \n")`
+`for tok in tokens:`
+    `# Iterating and Lemmatizing each word and Appending it to a list`
+    `lemmatizerOutput.append(lemmatizer.lemmatize(str(tok)))`
+`print(lemmatizerOutput)`
+
+
+BiGrams:
+
+
+`print("Bigrams :\n")`
+`bigramOutput = []`
+`for big in ngrams(tokens, 2):`
+    `# Fetching Bigrams using 'ngrams' method and Iterating it`
+    `bigramOutput.append(big)`
+`print(bigramOutput)`
+
+`# BiGram- Word Frequency`
+`# Using bigramOutput fetch the WordFreq Details`
+`wordFreq = FreqDist(bigramOutput)`
+`# Getting Most Common Words and Printing them - Will get the Counts from top to least`
+`mostCommon = wordFreq.most_common()`
+`print("BiGrams Frequency (From Top to Least) : \n", mostCommon)`
+`# Fetching the Top 5 Bigrams`
+`top5 = wordFreq.most_common(5)`
+`print("Top 5 BiGrams : \n", top5)`
+
+
+**Output:**
+
+![](https://github.com/KranthiKumarGangineni/Python/blob/master/Labs/Lab2/Documentation/TextFileOutput.PNG)
+
+
+**Task 4: K Nearest Neighbour**
+***
+
