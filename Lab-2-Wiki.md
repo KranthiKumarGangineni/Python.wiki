@@ -17,3 +17,11 @@
 `Class Id : 26`
 
 `Contribution: Done all the 4 along with Team Partner`
+
+
+**TASK1 : Linear Discriminanant Analysis vs Logistic Regression**
+***
+
+For this Task, We picked Digits Dataset and tried to analyze the dataset using Linear Regression Model, Logistic Regression and Linear Discriminant Analysis.
+
+> Logistic Regression
